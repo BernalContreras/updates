@@ -1,0 +1,8 @@
+{
+    "version": "1.0.1",
+    "zip": "Seguridad-by-BContreras-v1.0.1.zip",
+    "sha256": "89993c71a9402dfc6175f467305c419fc959a9991387f8aaa0a0f3e5438c149f",
+    "sig": "urEvGF7027x9gEcSfSGvX9v2tIlCJjpDdC4O3EfW7wOzqbeKmtMLMCHNr4yQNqa6YVNYWf+182hCwK+2YGhnBw==",
+    "notes": "",
+    "requires_php": "7.4"
+}

@@ -1,0 +1,8 @@
+{
+    "version": "1.0.1",
+    "zip": "SEO-by-BContreras-v1.0.1.zip",
+    "sha256": "b30e621b8f68fe88373d14a4ff2c0ede3b3a3decbb685fe849c60de002d2bb55",
+    "sig": "Z/XEjcCqsDMJHCuQv1T7meDyaolqeV2BD3kiCgfRirxwdgYs+c8ATxzky712xJ9tE24VfFroAzT5anLNheFjDw==",
+    "notes": "",
+    "requires_php": "7.4"
+}

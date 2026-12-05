@@ -1,0 +1,8 @@
+{
+    "version": "1.5.1",
+    "zip": "Visitas-by-BContreras-v1.5.1.zip",
+    "sha256": "c9fe8724078950fc731c198de7b913734d1b50bdea42025a11293accc285ca8e",
+    "sig": "JzE1e5xX+r+rMTgYm2W0qSXX+pmjayMCEZ+B2iMUGAks6tZATG30QcGMxiepbyERiYvZbrSoMVS363owmuQ3Bg==",
+    "notes": "",
+    "requires_php": "7.4"
+}

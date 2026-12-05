@@ -1,0 +1,8 @@
+{
+    "version": "1.1.1",
+    "zip": "Captcha-by-BContreras-v1.1.1.zip",
+    "sha256": "0f5dc0496bd2018113fbc553c147d39361918b3b83df5bf7ff7567d518d15957",
+    "sig": "To62KIiRTr7P+NxqMhp0PA/XQa/9JQ9CDYHI5n/HGFdQM5KijPWFzRekcGG8O+F6l8+S6DcLwYDwhTdj4AZEAw==",
+    "notes": "",
+    "requires_php": "7.4"
+}
